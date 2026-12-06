@@ -1,7 +1,5 @@
 # Actividad 2: Planificación multiobjetivo de rutas de drones en entornos urbanos
 
-**Autor:** Jose Javier Guerrero
-
 Este repositorio implementa y compara tres paradigmas algorítmicos para planificar rutas óptimas de drones en entornos urbanos con zonas de exclusión aérea (*no-fly zones*), gestión de autonomía de batería y múltiples objetivos en conflicto (minimizar distancia total, minimizar riesgo acumulado sobre zonas sensibles y minimizar paradas de recarga):
 
 * **`exact_bb/` (Branch-and-Bound Multiobjetivo):** Búsqueda exacta con ramificación y poda guiada por cotas inferiores admisibles y dominancia parcial de Pareto.
